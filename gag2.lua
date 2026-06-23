@@ -62,5 +62,5 @@ getgenv().Config = {
         ["Delay Send Profile Player"] = 180
     },
 }
-loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/...../refs/heads/main/KaitunGag2.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Kevinnaaa/GAG2/main/refs.lua"))()
 
